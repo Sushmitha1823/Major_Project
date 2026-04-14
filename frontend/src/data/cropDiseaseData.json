@@ -1,0 +1,480 @@
+{
+  "Rice": {
+    "name": {
+      "en": "Rice",
+      "hi": "चावल",
+      "te": "బియ్యం"
+    },
+    "diseases": [
+      {
+        "name": {
+          "en": "Bacterial Leaf Blight",
+          "hi": "जीवाणु पत्ती झुलसा",
+          "te": "బాక్టీరియా ఆకు బ్లైట్"
+        },
+        "description": {
+          "en": "Fungal disease affecting leaves",
+          "hi": "पत्तियों को प्रभावित करने वाला फफूंदी रोग",
+          "te": "ఆకులను ప్రభావితం చేసే శిలీంధ్ర వ్యాధి"
+        },
+        "symptoms": {
+          "en": "Yellow lesions on leaves with wavy margins, water-soaked spots",
+          "hi": "पत्तियों पर पीले घाव लहरदार किनारों के साथ, पानी से भीगे धब्बे",
+          "te": "ఆకులపై పసుపు గాయాలు తరంగి అంచులతో, నీటితో తడిసిన మచ్చలు"
+        },
+        "causes": {
+          "en": "Bacterial infection through wounds, high humidity, contaminated seeds",
+          "hi": "घावों के माध्यम से जीवाणु संक्रमण, उच्च आर्द्रता, दूषित बीज",
+          "te": "ాయాల ద్వారా బాక్టీరియా సంక్రమణ, అధిక తేమ, కలుషిత విత్తనాలు"
+        },
+        "treatment": {
+          "en": ["Use copper-based bactericides", "Remove infected plants", "Use resistant varieties"],
+          "hi": ["तांबे आधारित बैक्टीरिसाइड का उपयोग करें", "संक्रमित पौधों को हटाएं", "प्रतिरोधी किस्मों का उपयोग करें"],
+          "te": ["రాగి ఆధారిత బాక్టీరిసైడ్లు ఉపయోగించండి", "సంక్రమిత మొక్కలను తీసివేయండి", "నిరోధక రకాలు ఉపయోగించండి"]
+        },
+        "prevention": {
+          "en": ["Use certified seeds", "Proper field drainage", "Balanced fertilization"],
+          "hi": ["प्रमाणित बीजों का उपयोग करें", "उचित फील्ड जल निकासी", "संतुलित उर्वरक"],
+          "te": ["ప్రమాణీకృత విత్తనాలు ఉపయోగించండి", "సరైన పొలం నీటి పారుదల", "సమతుల్య ఎరువులు"]
+        },
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Zinc Sulphate"],
+        "pesticides": ["Buprofezin", "Thiamethoxam", "Chlorantraniliprole"],
+        "videos": [
+          {"name": "Bacterial Leaf Blight Treatment", "url": "https://youtube.com/watch?v=rice-blight"},
+          {"name": "Rice Disease Management", "url": "https://youtube.com/watch?v=rice-diseases"}
+        ]
+      },
+      {
+        "name": "Brown Spot",
+        "symptoms": "Brown circular spots with gray centers on leaves",
+        "causes": "Fungal infection, high humidity, poor nutrition",
+        "treatment": "Apply fungicides, improve drainage, balanced nutrients",
+        "prevention": "Use resistant varieties, proper spacing, avoid excess nitrogen",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Propiconazole", "Tebuconazole", "Azoxystrobin"],
+        "videos": [
+          {"name": "Brown Spot Management", "url": "https://youtube.com/watch?v=rice-brown-spot"}
+        ]
+      },
+      {
+        "name": "Blast",
+        "symptoms": "Diamond-shaped lesions on leaves, neck rot, panicle blast",
+        "causes": "Fungal pathogen, cool temperatures, high humidity",
+        "treatment": "Apply systemic fungicides, use resistant varieties",
+        "prevention": "Avoid excessive nitrogen, proper water management",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Tricyclazole", "Azoxystrobin", "Tebuconazole"],
+        "videos": [
+          {"name": "Rice Blast Control", "url": "https://youtube.com/watch?v=rice-blast"}
+        ]
+      }
+    ],
+    "general_care": "Plant in well-drained fields, maintain proper water depth, apply balanced fertilizers"
+  },
+  "Cotton": {
+    "diseases": [
+      {
+        "name": "Boll Rot",
+        "symptoms": "Rotting of cotton bolls, discoloration, lint damage",
+        "causes": "Fungal infection, high humidity, insect damage",
+        "treatment": "Apply fungicides, remove infected bolls, improve air circulation",
+        "prevention": "Proper spacing, avoid excess irrigation, timely insect control",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Ammonium Nitrate"],
+        "pesticides": ["Spinosad", "Emamectin Benzoate", "Chlorantraniliprole"],
+        "videos": [
+          {"name": "Cotton Boll Rot Management", "url": "https://youtube.com/watch?v=cotton-boll-rot"}
+        ]
+      },
+      {
+        "name": "Leaf Spot",
+        "symptoms": "Circular brown spots on leaves, premature defoliation",
+        "causes": "Fungal pathogens, high humidity, poor nutrition",
+        "treatment": "Apply fungicides, remove infected leaves",
+        "prevention": "Crop rotation, balanced fertilization, proper spacing",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Hexaconazole"],
+        "videos": [
+          {"name": "Cotton Leaf Spot Control", "url": "https://youtube.com/watch?v=cotton-leaf-spot"}
+        ]
+      }
+    ],
+    "general_care": "Maintain proper spacing, monitor for pests, apply nutrients based on soil test"
+  },
+  "Turmeric": {
+    "diseases": [
+      {
+        "name": "Leaf Blotch",
+        "symptoms": "Irregular brown patches on leaves, yellowing",
+        "causes": "Fungal infection, high humidity, poor drainage",
+        "treatment": "Apply fungicides, improve drainage",
+        "prevention": "Proper spacing, avoid water logging",
+        "fertilizers": ["Farmyard Manure", "Neem Cake", "NPK Fertilizer"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Carbendazim"],
+        "videos": [
+          {"name": "Turmeric Leaf Blotch", "url": "https://youtube.com/watch?v=turmeric-blotch"}
+        ]
+      },
+      {
+        "name": "Rhizome Rot",
+        "symptoms": "Rotting of underground rhizomes, foul smell",
+        "causes": "Fungal infection, water logging, poor drainage",
+        "treatment": "Improve drainage, apply fungicides to soil",
+        "prevention": "Well-drained soil, proper seed treatment",
+        "fertilizers": ["Farmyard Manure", "Neem Cake", "Bio-fertilizers"],
+        "pesticides": ["Carbendazim", "Thiram", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Turmeric Rhizome Rot", "url": "https://youtube.com/watch?v=turmeric-rhizome"}
+        ]
+      }
+    ],
+    "general_care": "Plant in raised beds, use organic manure, avoid water stagnation"
+  },
+  "Sugarcane": {
+    "diseases": [
+      {
+        "name": "Red Rot",
+        "symptoms": "Red discoloration in stalks, bitter taste, death of plants",
+        "causes": "Fungal pathogen, infected setts, poor drainage",
+        "treatment": "Remove infected plants, use disease-free setts",
+        "prevention": "Hot water treatment of setts, crop rotation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Ammonium Nitrate"],
+        "pesticides": ["Carbendazim", "Thiram", "Hexaconazole"],
+        "videos": [
+          {"name": "Sugarcane Red Rot", "url": "https://youtube.com/watch?v=sugarcane-red-rot"}
+        ]
+      },
+      {
+        "name": "Smut",
+        "symptoms": "Black sooty masses instead of normal tassels",
+        "causes": "Fungal infection, infected setts",
+        "treatment": "Remove infected plants, use healthy setts",
+        "prevention": "Sett treatment, crop rotation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Carbendazim", "Thiram", "Mancozeb"],
+        "videos": [
+          {"name": "Sugarcane Smut Control", "url": "https://youtube.com/watch?v=sugarcane-smut"}
+        ]
+      }
+    ],
+    "general_care": "Use disease-free setts, maintain proper irrigation, balanced fertilization"
+  },
+  "Wheat": {
+    "diseases": [
+      {
+        "name": "Leaf Rust",
+        "symptoms": "Orange-brown pustules on leaves",
+        "causes": "Fungal pathogen, cool temperatures, high humidity",
+        "treatment": "Apply fungicides, use resistant varieties",
+        "prevention": "Early planting, resistant varieties",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Zinc Sulphate"],
+        "pesticides": ["Propiconazole", "Tebuconazole", "Mancozeb"],
+        "videos": [
+          {"name": "Wheat Leaf Rust", "url": "https://youtube.com/watch?v=wheat-rust"}
+        ]
+      },
+      {
+        "name": "Powdery Mildew",
+        "symptoms": "White powdery coating on leaves and stems",
+        "causes": "Fungal infection, moderate temperatures, high humidity",
+        "treatment": "Apply sulfur-based fungicides",
+        "prevention": "Proper spacing, avoid excess nitrogen",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Sulfur", "Tebuconazole", "Hexaconazole"],
+        "videos": [
+          {"name": "Wheat Powdery Mildew", "url": "https://youtube.com/watch?v=wheat-mildew"}
+        ]
+      }
+    ],
+    "general_care": "Timely sowing, balanced fertilization, proper irrigation"
+  },
+  "Grape": {
+    "diseases": [
+      {
+        "name": "Downy Mildew",
+        "symptoms": "Yellow spots on upper leaf surface, white growth on underside",
+        "causes": "Fungal pathogen, high humidity, moderate temperatures",
+        "treatment": "Apply copper-based fungicides",
+        "prevention": "Proper canopy management, good air circulation",
+        "fertilizers": ["NPK 19:19:19", "Calcium Nitrate", "Potassium Nitrate"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Metalaxyl"],
+        "videos": [
+          {"name": "Grape Downy Mildew", "url": "https://youtube.com/watch?v=grape-downy"}
+        ]
+      },
+      {
+        "name": "Powdery Mildew",
+        "symptoms": "White powdery coating on leaves and fruits",
+        "causes": "Fungal infection, warm dry conditions",
+        "treatment": "Apply sulfur fungicides",
+        "prevention": "Proper pruning, good air circulation",
+        "fertilizers": ["NPK 19:19:19", "Potassium Nitrate"],
+        "pesticides": ["Sulfur", "Tebuconazole", "Hexaconazole"],
+        "videos": [
+          {"name": "Grape Powdery Mildew", "url": "https://youtube.com/watch?v=grape-powdery"}
+        ]
+      }
+    ],
+    "general_care": "Proper training and pruning, balanced nutrition, timely irrigation"
+  },
+  "Apple": {
+    "diseases": [
+      {
+        "name": "Apple Scab",
+        "symptoms": "Olive-green spots on leaves, black scabs on fruits",
+        "causes": "Fungal pathogen, cool wet weather",
+        "treatment": "Apply fungicides during bloom",
+        "prevention": "Resistant varieties, proper sanitation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Nitrate"],
+        "pesticides": ["Mancozeb", "Captan", "Myclobutanil"],
+        "videos": [
+          {"name": "Apple Scab Control", "url": "https://youtube.com/watch?v=apple-scab"}
+        ]
+      },
+      {
+        "name": "Fire Blight",
+        "symptoms": "Blackened branches, shepherd's crook appearance",
+        "causes": "Bacterial infection, warm humid weather",
+        "treatment": "Prune infected branches, apply streptomycin",
+        "prevention": "Resistant varieties, avoid excess nitrogen",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Streptomycin", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Apple Fire Blight", "url": "https://youtube.com/watch?v=apple-fire-blight"}
+        ]
+      }
+    ],
+    "general_care": "Proper pruning, balanced fertilization, disease monitoring"
+  },
+  "Orange": {
+    "diseases": [
+      {
+        "name": "Citrus Canker",
+        "symptoms": "Raised lesions on leaves, stems, and fruits",
+        "causes": "Bacterial infection, wind-driven rain",
+        "treatment": "Remove infected parts, apply copper sprays",
+        "prevention": "Use disease-free nursery stock, windbreaks",
+        "fertilizers": ["NPK 19:19:19", "Urea", "Super Phosphate"],
+        "pesticides": ["Copper Oxychloride", "Streptomycin", "Mancozeb"],
+        "videos": [
+          {"name": "Citrus Canker Management", "url": "https://youtube.com/watch?v=citrus-canker"}
+        ]
+      },
+      {
+        "name": "Greening (HLB)",
+        "symptoms": "Yellowing of leaves, bitter fruits, tree decline",
+        "causes": "Bacterial infection spread by psyllid insects",
+        "treatment": "Remove infected trees, control psyllid vectors",
+        "prevention": "Use disease-free planting material, vector control",
+        "fertilizers": ["NPK 19:19:19", "Micronutrients", "Organic Compost"],
+        "pesticides": ["Imidacloprid", "Thiamethoxam", "Dimethoate"],
+        "videos": [
+          {"name": "Citrus Greening Disease", "url": "https://youtube.com/watch?v=citrus-greening"}
+        ]
+      }
+    ],
+    "general_care": "Balanced nutrition, regular monitoring, proper irrigation"
+  },
+  "Cherry": {
+    "diseases": [
+      {
+        "name": "Brown Rot",
+        "symptoms": "Brown rot on fruits, circular spots on leaves",
+        "causes": "Fungal infection, warm wet weather",
+        "treatment": "Apply fungicides during bloom and fruit development",
+        "prevention": "Proper sanitation, good air circulation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Captan", "Myclobutanil", "Tebuconazole"],
+        "videos": [
+          {"name": "Cherry Brown Rot", "url": "https://youtube.com/watch?v=cherry-brown-rot"}
+        ]
+      }
+    ],
+    "general_care": "Proper pruning, balanced fertilization, disease monitoring"
+  },
+  "Mango": {
+    "diseases": [
+      {
+        "name": "Anthracnose",
+        "symptoms": "Dark spots on fruits and leaves, flower blight",
+        "causes": "Fungal infection, high humidity",
+        "treatment": "Apply fungicides during flowering",
+        "prevention": "Proper sanitation, resistant varieties",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Farmyard Manure"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Carbendazim"],
+        "videos": [
+          {"name": "Mango Anthracnose Control", "url": "https://youtube.com/watch?v=mango-anthracnose"}
+        ]
+      },
+      {
+        "name": "Powdery Mildew",
+        "symptoms": "White powdery coating on flowers and fruits",
+        "causes": "Fungal infection, cool humid conditions",
+        "treatment": "Apply sulfur fungicides",
+        "prevention": "Proper pruning, good air circulation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Sulfur", "Tebuconazole", "Hexaconazole"],
+        "videos": [
+          {"name": "Mango Powdery Mildew", "url": "https://youtube.com/watch?v=mango-powdery"}
+        ]
+      }
+    ],
+    "general_care": "Proper pruning, balanced nutrition, timely irrigation"
+  },
+  "Tomato": {
+    "diseases": [
+      {
+        "name": "Early Blight",
+        "symptoms": "Dark spots on lower leaves, concentric rings",
+        "causes": "Fungal pathogen, warm wet weather",
+        "treatment": "Apply fungicides, remove infected leaves",
+        "prevention": "Crop rotation, resistant varieties",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Nitrate"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Chlorothalonil"],
+        "videos": [
+          {"name": "Tomato Early Blight", "url": "https://youtube.com/watch?v=tomato-early-blight"}
+        ]
+      },
+      {
+        "name": "Late Blight",
+        "symptoms": "Water-soaked lesions on leaves, white mold growth",
+        "causes": "Fungal pathogen, cool wet conditions",
+        "treatment": "Apply systemic fungicides",
+        "prevention": "Proper drainage, resistant varieties",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Metalaxyl", "Mancozeb", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Tomato Late Blight", "url": "https://youtube.com/watch?v=tomato-late-blight"}
+        ]
+      },
+      {
+        "name": "Bacterial Spot",
+        "symptoms": "Small dark spots on leaves and fruits",
+        "causes": "Bacterial infection, warm wet weather",
+        "treatment": "Apply copper bactericides",
+        "prevention": "Resistant varieties, proper sanitation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Copper Oxychloride", "Streptomycin", "Mancozeb"],
+        "videos": [
+          {"name": "Tomato Bacterial Spot", "url": "https://youtube.com/watch?v=tomato-bacterial"}
+        ]
+      }
+    ],
+    "general_care": "Proper staking, balanced fertilization, regular monitoring"
+  },
+  "Potato": {
+    "diseases": [
+      {
+        "name": "Late Blight",
+        "symptoms": "Water-soaked lesions on leaves, tuber rot",
+        "causes": "Fungal pathogen, cool wet conditions",
+        "treatment": "Apply systemic fungicides",
+        "prevention": "Resistant varieties, proper hilling",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Nitrate"],
+        "pesticides": ["Metalaxyl", "Mancozeb", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Potato Late Blight", "url": "https://youtube.com/watch?v=potato-late-blight"}
+        ]
+      },
+      {
+        "name": "Early Blight",
+        "symptoms": "Dark spots on lower leaves, tuber lesions",
+        "causes": "Fungal pathogen, warm conditions",
+        "treatment": "Apply protectant fungicides",
+        "prevention": "Crop rotation, proper nutrition",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Chlorothalonil"],
+        "videos": [
+          {"name": "Potato Early Blight", "url": "https://youtube.com/watch?v=potato-early-blight"}
+        ]
+      }
+    ],
+    "general_care": "Proper hilling, balanced fertilization, disease monitoring"
+  },
+  "Corn (Maize)": {
+    "diseases": [
+      {
+        "name": "Northern Leaf Blight",
+        "symptoms": "Gray-green lesions on leaves, cigar-shaped",
+        "causes": "Fungal pathogen, moderate temperatures, high humidity",
+        "treatment": "Apply fungicides, resistant hybrids",
+        "prevention": "Crop rotation, resistant varieties",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Zinc Sulphate"],
+        "pesticides": ["Mancozeb", "Tebuconazole", "Azoxystrobin"],
+        "videos": [
+          {"name": "Corn Northern Leaf Blight", "url": "https://youtube.com/watch?v=corn-nlb"}
+        ]
+      },
+      {
+        "name": "Common Rust",
+        "symptoms": "Orange-brown pustules on leaves",
+        "causes": "Fungal pathogen, cool temperatures, high humidity",
+        "treatment": "Apply fungicides early",
+        "prevention": "Resistant hybrids, proper spacing",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Mancozeb", "Tebuconazole", "Propiconazole"],
+        "videos": [
+          {"name": "Corn Common Rust", "url": "https://youtube.com/watch?v=corn-rust"}
+        ]
+      }
+    ],
+    "general_care": "Proper plant density, balanced fertilization, timely irrigation"
+  },
+  "Onion": {
+    "diseases": [
+      {
+        "name": "Purple Blotch",
+        "symptoms": "Purple lesions on leaves, leaf dieback",
+        "causes": "Fungal pathogen, warm wet conditions",
+        "treatment": "Apply fungicides, proper irrigation",
+        "prevention": "Proper drainage, crop rotation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Mancozeb", "Copper Oxychloride", "Tebuconazole"],
+        "videos": [
+          {"name": "Onion Purple Blotch", "url": "https://youtube.com/watch?v=onion-purple-blotch"}
+        ]
+      },
+      {
+        "name": "Downy Mildew",
+        "symptoms": "Pale green patches on leaves, fuzzy growth",
+        "causes": "Fungal pathogen, cool humid conditions",
+        "treatment": "Apply systemic fungicides",
+        "prevention": "Proper spacing, good air circulation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Metalaxyl", "Mancozeb", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Onion Downy Mildew", "url": "https://youtube.com/watch?v=onion-downy"}
+        ]
+      }
+    ],
+    "general_care": "Proper spacing, balanced fertilization, avoid excess irrigation"
+  },
+  "Cabbage": {
+    "diseases": [
+      {
+        "name": "Black Rot",
+        "symptoms": "V-shaped lesions on leaves, black veins",
+        "causes": "Bacterial infection, warm wet weather",
+        "treatment": "Remove infected plants, apply copper sprays",
+        "prevention": "Resistant varieties, crop rotation",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash", "Calcium Nitrate"],
+        "pesticides": ["Copper Oxychloride", "Streptomycin", "Mancozeb"],
+        "videos": [
+          {"name": "Cabbage Black Rot", "url": "https://youtube.com/watch?v=cabbage-black-rot"}
+        ]
+      },
+      {
+        "name": "Downy Mildew",
+        "symptoms": "Yellow patches on leaves, white fuzzy growth",
+        "causes": "Fungal pathogen, cool humid conditions",
+        "treatment": "Apply fungicides",
+        "prevention": "Proper spacing, good drainage",
+        "fertilizers": ["Urea", "DAP", "Muriate of Potash"],
+        "pesticides": ["Metalaxyl", "Mancozeb", "Copper Oxychloride"],
+        "videos": [
+          {"name": "Cabbage Downy Mildew", "url": "https://youtube.com/watch?v=cabbage-downy"}
+        ]
+      }
+    ],
+    "general_care": "Proper spacing, balanced fertilization, regular monitoring"
+  }
+}

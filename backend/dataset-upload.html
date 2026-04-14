@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Disease Dataset Upload</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        textarea {
+            width: 100%;
+            height: 300px;
+            font-family: monospace;
+            font-size: 12px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #229954;
+        }
+        .error {
+            color: #e74c3c;
+            background-color: #fdf2f2;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .success {
+            color: #27ae60;
+            background-color: #f2fdf5;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .format-example {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 12px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌾 Crop Disease Dataset Manager</h1>
+        
+        <div class="section">
+            <h2>📖 Instructions</h2>
+            <p>Use this tool to upload and manage your crop disease dataset. Follow the format below:</p>
+            <div class="format-example">{
+  "rice": {
+    "diseases": [
+      {
+        "name": "Bacterial Leaf Blight",
+        "description": "A bacterial disease causing yellow lesions...",
+        "fertilizer": "Apply balanced NPK 20:20:20...",
+        "pesticide": "Streptomycin sulfate at 100 ppm...",
+        "prevention": ["Use resistant varieties", "Remove infected plants"],
+        "budget": {
+          "low": { "product": "Copper Oxychloride 500g", "price": "₹150", "link": "URL" },
+          "medium": { "product": "Streptomycin 100ml", "price": "₹450", "link": "URL" },
+          "high": { "product": "Kasugamycin 20% SL", "price": "₹1200", "link": "URL" }
+        }
+      }
+    ]
+  }
+}</div>
+        </div>
+
+        <div class="section">
+            <h2>📤 Upload Dataset</h2>
+            <textarea id="datasetInput" placeholder="Paste your JSON dataset here..."></textarea>
+            <div>
+                <button onclick="uploadDataset()">📤 Upload Dataset</button>
+                <button onclick="loadCurrentDataset()">📥 Load Current Dataset</button>
+                <button onclick="clearData()">🗑️ Clear</button>
+            </div>
+            <div id="message"></div>
+        </div>
+
+        <div class="section">
+            <h2>📊 Current Status</h2>
+            <div id="status">Loading...</div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:5000/api/dataset';
+
+        async function showMessage(message, type = 'info') {
+            const messageDiv = document.getElementById('message');
+            messageDiv.innerHTML = `<div class="${type}">${message}</div>`;
+            setTimeout(() => {
+                messageDiv.innerHTML = '';
+            }, 5000);
+        }
+
+        async function loadCurrentDataset() {
+            try {
+                const response = await fetch(`${API_BASE}/diseases`);
+                const data = await response.json();
+                
+                if (data.success) {
+                    document.getElementById('datasetInput').value = JSON.stringify(data.dataset, null, 2);
+                    showMessage('Current dataset loaded successfully', 'success');
+                    updateStatus(data.availableCrops);
+                } else {
+                    showMessage('Failed to load dataset: ' + data.error, 'error');
+                }
+            } catch (error) {
+                showMessage('Error loading dataset: ' + error.message, 'error');
+            }
+        }
+
+        async function uploadDataset() {
+            const datasetText = document.getElementById('datasetInput').value.trim();
+            
+            if (!datasetText) {
+                showMessage('Please enter dataset data', 'error');
+                return;
+            }
+
+            try {
+                // Validate JSON
+                const dataset = JSON.parse(datasetText);
+                
+                // Validate structure
+                for (const [crop, cropData] of Object.entries(dataset)) {
+                    if (!cropData.diseases || !Array.isArray(cropData.diseases)) {
+                        throw new Error(`Invalid structure for crop: ${crop}`);
+                    }
+                    
+                    for (const disease of cropData.diseases) {
+                        if (!disease.name || !disease.description || !disease.fertilizer || !disease.pesticide) {
+                            throw new Error(`Missing required fields in disease for crop: ${crop}`);
+                        }
+                    }
+                }
+                
+                const response = await fetch(`${API_BASE}/diseases`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ dataset })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showMessage(`Dataset uploaded successfully! ${result.cropsCount} crops added.`, 'success');
+                    updateStatus(Object.keys(dataset));
+                } else {
+                    showMessage('Upload failed: ' + result.error, 'error');
+                }
+            } catch (error) {
+                showMessage('Invalid JSON format: ' + error.message, 'error');
+            }
+        }
+
+        async function updateStatus(crops = null) {
+            try {
+                if (!crops) {
+                    const response = await fetch(`${API_BASE}/diseases`);
+                    const data = await response.json();
+                    crops = data.availableCrops;
+                }
+                
+                const statusDiv = document.getElementById('status');
+                statusDiv.innerHTML = `
+                    <p><strong>🌾 Available Crops (${crops.length}):</strong></p>
+                    <p>${crops.join(', ') || 'No crops added yet'}</p>
+                `;
+            } catch (error) {
+                document.getElementById('status').innerHTML = '<p>Failed to load status</p>';
+            }
+        }
+
+        function clearData() {
+            document.getElementById('datasetInput').value = '';
+            showMessage('Data cleared', 'info');
+        }
+
+        // Load current dataset on page load
+        window.onload = () => {
+            loadCurrentDataset();
+        };
+    </script>
+</body>
+</html>
